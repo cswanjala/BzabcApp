@@ -1,0 +1,67 @@
+{
+    "quiz_section_id": "460",
+    "qs_points": "4",
+    "meta_description": "This section provides a sample of QT 60",
+    "questions": [
+        {
+            "question_id": "1518",
+            "question_type_id": "60",
+            "name": "QT60 Sample 1",
+            "description": "This question provides a sample of QT 60",
+            "question_meta": {
+                "image": "1522264300123.jpeg",
+                "label": "Trace the letter.",
+                "svg": "1481113822.svg",
+                "sound": "1481101561.mp3"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1519",
+            "question_type_id": "60",
+            "name": "QT60 Sample 2",
+            "description": "This question provides a sample of QT 60",
+            "question_meta": {
+                "image": "1522264300123.jpeg",
+                "label": "Trace the letter.",
+                "svg": "1481113842.svg",
+                "sound": "1481101524.mp3"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1520",
+            "question_type_id": "60",
+            "name": "QT60 Sample 3",
+            "description": "This question provides a sample of QT 60",
+            "question_meta": {
+                "image": "1522264302136.jpeg",
+                "label": "Trace the letter.",
+                "svg": "1526584080685.svg",
+                "sound": "1481101572.mp3"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1521",
+            "question_type_id": "60",
+            "name": "QT60 Sample 4",
+            "description": "This question provides a sample of QT 60",
+            "question_meta": {
+                "image": "1522264302136.jpeg",
+                "label": "Trace the letter.",
+                "svg": "1481113873.svg",
+                "sound": "1481101538.mp3"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

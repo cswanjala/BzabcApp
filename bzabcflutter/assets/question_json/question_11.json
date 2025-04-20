@@ -1,0 +1,107 @@
+{
+    "quiz_section_id": "453",
+    "qs_points": "4",
+    "meta_description": "This quiz section is used as a sample",
+    "questions": [
+        {
+            "question_id": "1486",
+            "question_type_id": "11",
+            "name": "QT11 Sample 1",
+            "description": "This question is used as a sample to show QT11",
+            "question_meta": {
+                "question": {
+                    "image": "1522183989951.jpeg",
+                    "label": "Dog",
+                    "sound": "1481216249.mp3"
+                },
+                "correctAnswer": {
+                    "label": "Dog",
+                    "sound": "1481216249.mp3"
+                },
+                "incorrectAnswers": [
+                    "Cat",
+                    "Fish",
+                    "Bird"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1487",
+            "question_type_id": "11",
+            "name": "QT11 Sample 2",
+            "description": "This question is used as a sample to show QT11",
+            "question_meta": {
+                "question": {
+                    "image": "1522183987177.jpeg",
+                    "label": "Cat",
+                    "sound": "1481216240.mp3"
+                },
+                "correctAnswer": {
+                    "label": "Cat",
+                    "sound": "1481216240.mp3"
+                },
+                "incorrectAnswers": [
+                    "Dog",
+                    "Fish",
+                    "Bird"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1488",
+            "question_type_id": "11",
+            "name": "QT11 Sample 3",
+            "description": "This question is used as a sample to show QT11",
+            "question_meta": {
+                "question": {
+                    "image": "1522184000277.jpeg",
+                    "label": "Fish",
+                    "sound": "1522183053946.mp3"
+                },
+                "correctAnswer": {
+                    "label": "Fish",
+                    "sound": "1522183053946.mp3"
+                },
+                "incorrectAnswers": [
+                    "Dog",
+                    "Cat",
+                    "Bird"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1489",
+            "question_type_id": "11",
+            "name": "QT11 Sample 4",
+            "description": "This question is used as a sample to show QT11",
+            "question_meta": {
+                "question": {
+                    "image": "1522183984722.jpeg",
+                    "label": "Bird",
+                    "sound": "1481216232.mp3"
+                },
+                "correctAnswer": {
+                    "label": "Bird",
+                    "sound": "1481216232.mp3"
+                },
+                "incorrectAnswers": [
+                    "Dog",
+                    "Cat",
+                    "Fish"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

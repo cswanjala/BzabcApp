@@ -1,0 +1,75 @@
+{
+    "quiz_section_id": "457",
+    "qs_points": "4",
+    "meta_description": "This section provides a sample of QT 22",
+    "questions": [
+        {
+            "question_id": "1503",
+            "question_type_id": "22",
+            "name": "QT22 Sample 1",
+            "description": "This question provides a sample of QT 22",
+            "question_meta": {
+                "question": {
+                    "image": "1522190599653.jpeg",
+                    "label": "Reorder the letter groups to spell the word",
+                    "sound": "1481216249.mp3"
+                },
+                "text_answer": "d og"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1504",
+            "question_type_id": "22",
+            "name": "QT22 Sample 2",
+            "description": "This question provides a sample of QT 22",
+            "question_meta": {
+                "question": {
+                    "image": "1522190599788.jpeg",
+                    "label": "Reorder the letter groups to spell the word",
+                    "sound": "1481216240.mp3"
+                },
+                "text_answer": "c at"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1505",
+            "question_type_id": "22",
+            "name": "QT22 Sample 3",
+            "description": "This question provides a sample of QT 22",
+            "question_meta": {
+                "question": {
+                    "image": "1522190613911.jpeg",
+                    "label": "Reorder the letter groups to spell the word",
+                    "sound": "1522183053946.mp3"
+                },
+                "text_answer": "fi sh"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1506",
+            "question_type_id": "22",
+            "name": "QT22 Sample 4",
+            "description": "This question provides a sample of QT 22",
+            "question_meta": {
+                "question": {
+                    "image": "1481167251.jpeg",
+                    "label": "Reorder the letter groups to spell the word",
+                    "sound": "1481216232.mp3"
+                },
+                "text_answer": "b ird"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

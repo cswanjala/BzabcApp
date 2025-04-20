@@ -1,0 +1,112 @@
+{
+    "quiz_section_id": "468",
+    "qs_points": "9",
+    "meta_description": "This section provides a sample of QT 110",
+    "questions": [
+        {
+            "question_id": "1526",
+            "question_type_id": "110",
+            "name": "QT110 Sample 1",
+            "description": "This question provides a sample of QT 110",
+            "question_meta": {
+                "image": "1595434507171.jpg",
+                "sound": "1572980223979.mp3",
+                "title": "Addition",
+                "subtitle": "with numbers",
+                "text": "Sample addition question",
+                "expression": {
+                    "firstValue": "0",
+                    "secondValue": "25",
+                    "action": "+"
+                },
+                "firstValueRange": {
+                    "low": "0",
+                    "high": "100",
+                    "step": "1"
+                },
+                "secondValueRange": {
+                    "low": "25",
+                    "high": "100",
+                    "step": "25"
+                },
+                "useOnlyNatural": 1,
+                "typingFromRight": 0,
+                "showCarryOvers": 0,
+                "useVerticalLayout": 0
+            },
+            "iterations": "3",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1527",
+            "question_type_id": "110",
+            "name": "QT110 Sample 2",
+            "description": "This question provides a sample of QT 110",
+            "question_meta": {
+                "image": "1595281063110.jpg",
+                "sound": "1572980223979.mp3",
+                "title": "Subtraction",
+                "subtitle": "with numbers",
+                "text": "Sample subtraction question",
+                "expression": {
+                    "firstValue": "100",
+                    "secondValue": "24",
+                    "action": "-"
+                },
+                "firstValueRange": {
+                    "low": "1",
+                    "high": "50",
+                    "step": "3"
+                },
+                "secondValueRange": {
+                    "low": "",
+                    "high": "",
+                    "step": ""
+                },
+                "useOnlyNatural": 1,
+                "typingFromRight": 0,
+                "showCarryOvers": 0,
+                "useVerticalLayout": 0
+            },
+            "iterations": "3",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1528",
+            "question_type_id": "110",
+            "name": "QT110 Sample 3",
+            "description": "This question provides an sample of QT 110",
+            "question_meta": {
+                "image": "1595441126697.jpg",
+                "sound": "1572980223979.mp3",
+                "title": "Multiplication",
+                "subtitle": "with numbers",
+                "text": "Sample multiplication question",
+                "expression": {
+                    "firstValue": "5",
+                    "secondValue": "0",
+                    "action": "*"
+                },
+                "firstValueRange": {
+                    "low": "",
+                    "high": "",
+                    "step": ""
+                },
+                "secondValueRange": {
+                    "low": "1",
+                    "high": "10",
+                    "step": "1"
+                },
+                "useOnlyNatural": 0,
+                "typingFromRight": 1,
+                "showCarryOvers": 0,
+                "useVerticalLayout": 1
+            },
+            "iterations": "3",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

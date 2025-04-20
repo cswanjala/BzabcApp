@@ -1,0 +1,50 @@
+{
+    "quiz_section_id": "461",
+    "qs_points": "4",
+    "meta_description": "This section provides a sample of QT 10",
+    "questions": [
+        {
+            "question_id": "1485",
+            "question_type_id": "10",
+            "name": "QT10 Sample",
+            "description": "This question is a sample of QT10 to be used in the QT sample course.",
+            "question_meta": {
+                "0": [
+                    {
+                        "label": "Select the correct answer",
+                        "hidden_answer": "Dog",
+                        "image": "1522190599653.jpeg",
+                        "sound": "1481216249.mp3"
+                    }
+                ],
+                "1": [
+                    {
+                        "label": "Select the correct answer",
+                        "hidden_answer": "Cat",
+                        "image": "1522190599788.jpeg",
+                        "sound": "1481216240.mp3"
+                    }
+                ],
+                "2": [
+                    {
+                        "label": "Select the correct answer",
+                        "hidden_answer": "Fish",
+                        "image": "1522190613911.jpeg",
+                        "sound": "1558237371955.mp3"
+                    }
+                ],
+                "3": [
+                    {
+                        "label": "Select the correct answer",
+                        "hidden_answer": "Bird",
+                        "image": "1522190596496.jpeg",
+                        "sound": "1481216232.mp3"
+                    }
+                ]
+            },
+            "iterations": "4",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

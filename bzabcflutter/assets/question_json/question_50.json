@@ -1,0 +1,46 @@
+{
+    "quiz_section_id": "463",
+    "qs_points": "16",
+    "meta_description": "This section provides a sample of QT 50",
+    "questions": [
+        {
+            "question_id": "1515",
+            "question_type_id": "50",
+            "name": "QT50 Sample",
+            "description": "This question provides a sample of QT 50",
+            "question_meta": {
+                "0": [
+                    {
+                        "label": "Dog",
+                        "image": "1522183828597.jpeg",
+                        "sound": "1481216249.mp3"
+                    }
+                ],
+                "1": [
+                    {
+                        "label": "Cat",
+                        "image": "1522183827872.jpeg",
+                        "sound": "1481216240.mp3"
+                    }
+                ],
+                "2": [
+                    {
+                        "label": "Fish",
+                        "image": "1522183831580.jpeg",
+                        "sound": "1522183053946.mp3"
+                    }
+                ],
+                "3": [
+                    {
+                        "label": "Bird",
+                        "image": "1522183826318.jpeg",
+                        "sound": "1481216232.mp3"
+                    }
+                ]
+            },
+            "iterations": "4",
+            "points_each": "4",
+            "timer": "45"
+        }
+    ]
+}

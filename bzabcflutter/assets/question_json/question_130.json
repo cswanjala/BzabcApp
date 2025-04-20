@@ -1,0 +1,276 @@
+{
+    "quiz_section_id": "470",
+    "qs_points": "22",
+    "meta_description": "This section provides a sample of QT 130",
+    "questions": [
+        {
+            "question_id": "1530",
+            "question_type_id": "130",
+            "name": "QT130 Sample 1",
+            "description": "This question provides a sample of QT 130",
+            "question_meta": {
+                "image": "",
+                "sound": "",
+                "title": "12 x 12 multiplication table",
+                "subtitle": "Fill in the blanks",
+                "text": "Sample showing defined rows and blanks",
+                "grid": {
+                    "columns": "12",
+                    "rows": "12",
+                    "type": "row-by-row",
+                    "data": [
+                        {
+                            "start": 1,
+                            "step": 1
+                        },
+                        {
+                            "start": 2,
+                            "step": 2
+                        },
+                        {
+                            "start": 3,
+                            "step": 3
+                        },
+                        {
+                            "start": 4,
+                            "step": 4
+                        },
+                        {
+                            "start": 5,
+                            "step": 5
+                        },
+                        {
+                            "start": 6,
+                            "step": 6
+                        },
+                        {
+                            "start": 7,
+                            "step": 7
+                        },
+                        {
+                            "start": 8,
+                            "step": 8
+                        },
+                        {
+                            "start": 9,
+                            "step": 9
+                        },
+                        {
+                            "start": 10,
+                            "step": 10
+                        },
+                        {
+                            "start": 11,
+                            "step": 11
+                        },
+                        {
+                            "start": 12,
+                            "step": 12
+                        }
+                    ]
+                },
+                "omitNumber": null,
+                "omitCells": [
+                    [
+                        "1",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0"
+                    ],
+                    [
+                        "0",
+                        "1",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0"
+                    ],
+                    [
+                        "0",
+                        "0",
+                        "1",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0"
+                    ],
+                    [
+                        "0",
+                        "0",
+                        "0",
+                        "1",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0"
+                    ],
+                    [
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "1",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0"
+                    ],
+                    [
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "1",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0"
+                    ],
+                    [
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "1",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0"
+                    ],
+                    [
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "1",
+                        "0",
+                        "0",
+                        "0",
+                        "0"
+                    ],
+                    [
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "1",
+                        "0",
+                        "0",
+                        "0"
+                    ],
+                    [
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "1",
+                        "0",
+                        "0"
+                    ],
+                    [
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "1",
+                        "0"
+                    ],
+                    [
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "1"
+                    ]
+                ]
+            },
+            "iterations": "1",
+            "points_each": "12",
+            "timer": "45"
+        },
+        {
+            "question_id": "1531",
+            "question_type_id": "130",
+            "name": "QT130 Sample 2",
+            "description": "This question provides a sample of QT 130",
+            "question_meta": {
+                "image": "",
+                "sound": "",
+                "title": "Count by 7",
+                "subtitle": "Fill in the blanks",
+                "text": "Sample of full fill with random blanks",
+                "grid": {
+                    "columns": "8",
+                    "rows": "3",
+                    "type": "autofill",
+                    "data": {
+                        "start": 0,
+                        "step": 7
+                    }
+                },
+                "omitNumber": 10,
+                "omitCells": null
+            },
+            "iterations": "1",
+            "points_each": "10",
+            "timer": "70"
+        }
+    ]
+}

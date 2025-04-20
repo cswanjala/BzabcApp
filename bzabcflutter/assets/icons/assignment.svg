@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="46.069" height="49.796" viewBox="0 0 46.069 49.796">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#5d9dd4"/>
+    </linearGradient>
+    <filter id="Path_44168" x="0" y="0" width="39.991" height="43.684" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Path_44169" x="14.997" y="15.765" width="28.788" height="30.408" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-2"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Path_44170" x="22.503" y="12.382" width="23.566" height="23.083" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-3"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-3"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Path_44171" x="13.126" y="26.513" width="23.152" height="23.283" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-4"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-4"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="noun-assignment-3202074" transform="translate(-101.87 -37.151)">
+    <g transform="matrix(1, 0, 0, 1, 101.87, 37.15)" filter="url(#Path_44168)">
+      <path id="Path_44168-2" data-name="Path 44168" d="M209.331,100.732a2.192,2.192,0,0,0-2.173-2.173H187.552c.039.356,0,6.277,0,6.277s2.163-.074,9.413-.074h7.151a.4.4,0,0,1,.4.4v1.185a.4.4,0,0,1-.4.4H187.552l.01,15.132a2.192,2.192,0,0,0,2.173,2.173h10.588l9.008-12.8Zm-8.652,17.5a.4.4,0,0,1-.4.4h-7.862a.4.4,0,0,1-.4-.4v-1.185a.4.4,0,0,1,.4-.4h7.823a.4.4,0,0,1,.4.4v1.186Zm3.832-5.966a.4.4,0,0,1-.4.4H192.421a.4.4,0,0,1-.4-.4v-1.185a.4.4,0,0,1,.4-.4h11.695a.4.4,0,0,1,.4.4Z" transform="translate(-178.44 -92.46)" stroke="#fff" stroke-width="0.2" fill="url(#linear-gradient)"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 101.87, 37.15)" filter="url(#Path_44169)">
+      <path id="Path_44169-2" data-name="Path 44169" d="M400.4,331.92l3.911,2.766,6.6-9.364L407,322.556Z" transform="translate(-376.26 -300.65)" stroke="#fff" stroke-width="0.2" fill="url(#linear-gradient)"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 101.87, 37.15)" filter="url(#Path_44170)">
+      <path id="Path_44170-2" data-name="Path 44170" d="M511.857,276.728l-2.963-2.094a.585.585,0,0,0-.83.158L506.8,276.57l3.951,2.766,1.264-1.778a.579.579,0,0,0-.158-.83Z" transform="translate(-475.16 -256.01)" stroke="#fff" stroke-width="0.2" fill="url(#linear-gradient)"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 101.87, 37.15)" filter="url(#Path_44171)">
+      <path id="Path_44171-2" data-name="Path 44171" d="M373.5,476.024a.662.662,0,0,0-.118.474l.118,2.726a.75.75,0,0,0,.948.672l2.608-.79a.9.9,0,0,0,.4-.277l.83-1.185-3.951-2.766Z" transform="translate(-351.14 -442.23)" stroke="#fff" stroke-width="0.2" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+</svg>

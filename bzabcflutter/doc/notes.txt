@@ -1,0 +1,7 @@
+
+
+
+macOS
+Add the following key-value pair to macos/Runner/DebugProfile.entitlements and macos/Runner/Release.entitlements:
+<key>com.apple.security.network.client</key>
+<true/>

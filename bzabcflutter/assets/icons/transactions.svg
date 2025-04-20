@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48.2" height="39.484" viewBox="0 0 48.2 39.484">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#5d9dd4"/>
+    </linearGradient>
+    <filter id="Icon_material-compare-arrows" x="0" y="0" width="48.2" height="39.484" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#Icon_material-compare-arrows)">
+    <path id="Icon_material-compare-arrows-2" data-name="Icon material-compare-arrows" d="M13.515,21H3v3H13.515v4.5l5.985-6-5.985-6V21Zm8.97-1.5V15H33V12H22.485V7.5l-5.985,6Z" transform="translate(6.1 -1.26)" stroke="#fff" stroke-width="0.2" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

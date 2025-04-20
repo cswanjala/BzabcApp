@@ -1,0 +1,45 @@
+{
+    "quiz_section_id": "462",
+    "qs_points": "4",
+    "meta_description": "This section provides a sample of QT 13",
+    "questions": [
+        {
+            "question_id": "1494",
+            "question_type_id": "13",
+            "name": "QT13 Sample",
+            "description": "This question will provide an sample of QT13",
+            "question_meta": {
+                "question": {
+                    "image": "1522183989951.jpeg",
+                    "label": "Dog",
+                    "sound": "1481216249.mp3"
+                },
+                "correctAnswer": {
+                    "image": "1595265603800.jpg",
+                    "label": "Dog",
+                    "sound": "1481216249.mp3"
+                },
+                "incorrectAnswers": [
+                    {
+                        "image": "1524088047247.jpg",
+                        "label": "Cat",
+                        "sound": "1481216240.mp3"
+                    },
+                    {
+                        "image": "1524088044140.jpg",
+                        "label": "Fish",
+                        "sound": "1522183053946.mp3"
+                    },
+                    {
+                        "image": "1595264656441.jpg",
+                        "label": "Bird",
+                        "sound": "1481216232.mp3"
+                    }
+                ]
+            },
+            "iterations": "4",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

@@ -1,0 +1,79 @@
+{
+    "quiz_section_id": "459",
+    "qs_points": "4",
+    "meta_description": "This section provides a sample of QT 40",
+    "questions": [
+        {
+            "question_id": "1511",
+            "question_type_id": "40",
+            "name": "QT40 Sample 1",
+            "description": "This question provides a sample of QT 40",
+            "question_meta": {
+                "question": {
+                    "image": "1522190599653.jpeg",
+                    "dragWord": "dog",
+                    "sound": "1480914664.mp3"
+                },
+                "correctAnswer": "It's a ___",
+                "incorrectAnswer": "It's not a ___"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1512",
+            "question_type_id": "40",
+            "name": "QT40 Sample 2",
+            "description": "This question provides a sample of QT 40",
+            "question_meta": {
+                "question": {
+                    "image": "1481167084.jpeg",
+                    "dragWord": "cat",
+                    "sound": "1480914640.mp3"
+                },
+                "correctAnswer": "It's a ___",
+                "incorrectAnswer": "It's not a ___"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1513",
+            "question_type_id": "40",
+            "name": "QT40 Sample 3",
+            "description": "This question provides a sample of QT 40",
+            "question_meta": {
+                "question": {
+                    "image": "1522190613911.jpeg",
+                    "dragWord": "fish",
+                    "sound": "1522182275783.mp3"
+                },
+                "correctAnswer": "It's a ___",
+                "incorrectAnswer": "It's not a ___"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1514",
+            "question_type_id": "40",
+            "name": "QT40 Sample 4",
+            "description": "This question provides a sample of QT 40",
+            "question_meta": {
+                "question": {
+                    "image": "1522190596496.jpeg",
+                    "dragWord": "bird",
+                    "sound": "1480914601.mp3"
+                },
+                "correctAnswer": "It's a ___",
+                "incorrectAnswer": "It's not a ___"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

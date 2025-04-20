@@ -1,0 +1,95 @@
+{
+    "quiz_section_id": "454",
+    "qs_points": "4",
+    "meta_description": "This section is used to provide a sample of QT 12",
+    "questions": [
+        {
+            "question_id": "1490",
+            "question_type_id": "12",
+            "name": "QT12 Sample 1",
+            "description": "This question provides an sample of QT12",
+            "question_meta": {
+                "question": {
+                    "image": "1522190599653.jpeg",
+                    "label": "___ o g",
+                    "sound": "1481216249.mp3"
+                },
+                "correctAnswer": "D",
+                "incorrectAnswers": [
+                    "C",
+                    "F",
+                    "B"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1491",
+            "question_type_id": "12",
+            "name": "QT12 Sample 2",
+            "description": "This question provides an sample of QT12",
+            "question_meta": {
+                "question": {
+                    "image": "1522190599788.jpeg",
+                    "label": "___ a t",
+                    "sound": "1481216240.mp3"
+                },
+                "correctAnswer": "C",
+                "incorrectAnswers": [
+                    "D",
+                    "F",
+                    "B"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1492",
+            "question_type_id": "12",
+            "name": "QT12 Sample 3",
+            "description": "This question provides an sample of QT12",
+            "question_meta": {
+                "question": {
+                    "image": "1522190613911.jpeg",
+                    "label": "___ i s h",
+                    "sound": "1522183053946.mp3"
+                },
+                "correctAnswer": "F",
+                "incorrectAnswers": [
+                    "D",
+                    "C",
+                    "B"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1493",
+            "question_type_id": "12",
+            "name": "QT12 Sample 4",
+            "description": "This question provides an sample of QT12",
+            "question_meta": {
+                "question": {
+                    "image": "1522190596496.jpeg",
+                    "label": "___ i r d",
+                    "sound": "1481216232.mp3"
+                },
+                "correctAnswer": "B",
+                "incorrectAnswers": [
+                    "D",
+                    "C",
+                    "F"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "quiz_section_id": "469",
+    "qs_points": "4",
+    "meta_description": "This section provides a sample of QT 120",
+    "questions": [
+        {
+            "question_id": "1529",
+            "question_type_id": "120",
+            "name": "QT120 Sample",
+            "description": "This question provides a sample of QT 120",
+            "question_meta": {
+                "image": "1595441141677.jpg",
+                "sound": "1572980223979.mp3",
+                "title": "Division",
+                "subtitle": "by numbers",
+                "text": "Practice division",
+                "expression": {
+                    "firstValue": "0",
+                    "secondValue": "2"
+                },
+                "firstValueRange": {
+                    "low": "0",
+                    "high": "100",
+                    "step": "8"
+                },
+                "secondValueRange": {
+                    "low": "2",
+                    "high": "30",
+                    "step": "2"
+                },
+                "useOnlyNatural": 1,
+                "typingFromRight": 0,
+                "showCarryOvers": 0
+            },
+            "iterations": "4",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

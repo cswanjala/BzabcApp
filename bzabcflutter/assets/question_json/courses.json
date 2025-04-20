@@ -1,0 +1,79 @@
+{
+    "data": {
+        "user_id": 1680,
+        "user_name": "Beth Q",
+        "child_image": "https://bzabc.s3.ap-southeast-1.amazonaws.com/avatars/16333478633653.jpg",
+        "is_automated": 1,
+        "classroom_id": null,
+        "classrooms": [
+            {
+                "classroom_id": 129,
+                "classroom_name": "Chinese Characters",
+                "is_exam": 0,
+                "GMT_timestamp": "2022-03-14 04:41:52",
+                "course_image": "http://d3q0sn0d4pn16a.cloudfront.net/images/2048/1556552593440.png",
+                "course_template_url": "http://d3q0sn0d4pn16a.cloudfront.net/course_templates/1616694730.json",
+                "course_status": {
+                    "progress": [
+                        0,
+                        100,
+                        0
+                    ],
+                    "avg_performance": 0,
+                    "current_lesson": 5280
+                }
+            },
+            {
+                "classroom_id": 162,
+                "classroom_name": "Spelling and Phonics: Short Vowels - February 26, 2022",
+                "is_exam": 0,
+                "GMT_timestamp": "2022-03-14 04:41:52",
+                "course_image": "http://d3q0sn0d4pn16a.cloudfront.net/images/2048/1559008624226.jpg",
+                "course_template_url": "http://d3q0sn0d4pn16a.cloudfront.net/course_templates/1559008912.json",
+                "course_status": {
+                    "progress": [
+                        0,
+                        0,
+                        100
+                    ],
+                    "avg_performance": 0,
+                    "current_lesson": 4627
+                }
+            },
+            {
+                "classroom_id": 161,
+                "classroom_name": "Beginning Letter Sounds - February 19, 2022",
+                "is_exam": 0,
+                "GMT_timestamp": "2022-03-14 04:41:52",
+                "course_image": "http://d3q0sn0d4pn16a.cloudfront.net/images/2048/1559007378410.png",
+                "course_template_url": "http://d3q0sn0d4pn16a.cloudfront.net/course_templates/1559008860.json",
+                "course_status": {
+                    "progress": [
+                        0,
+                        0,
+                        100
+                    ],
+                    "avg_performance": 0,
+                    "current_lesson": 4639
+                }
+            },
+            {
+                "classroom_id": 160,
+                "classroom_name": "BZabc Level 1 : Workbook - February 18, 2022",
+                "is_exam": 0,
+                "GMT_timestamp": "2022-03-14 04:41:52",
+                "course_image": "http://d3q0sn0d4pn16a.cloudfront.net/images/2048/1559009496719.jpg",
+                "course_template_url": "http://d3q0sn0d4pn16a.cloudfront.net/course_templates/1559009584.json",
+                "course_status": {
+                    "progress": [
+                        0,
+                        0,
+                        100
+                    ],
+                    "avg_performance": 0,
+                    "current_lesson": 4665
+                }
+            }
+        ]
+    }
+}

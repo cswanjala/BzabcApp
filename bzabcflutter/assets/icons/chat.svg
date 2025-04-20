@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="51.516" height="46.207" viewBox="0 0 51.516 46.207">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#5d9dd4"/>
+    </linearGradient>
+    <filter id="Path_44164" x="0" y="0" width="51.516" height="46.207" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="chat" transform="translate(-60.9 -38.531)">
+    <g transform="matrix(1, 0, 0, 1, 60.9, 38.53)" filter="url(#Path_44164)">
+      <path id="Path_44164-2" data-name="Path 44164" d="M91.959,44.631c-6.272,0-11.358,4.039-11.358,9.02s5.086,9.02,11.358,9.02q.634,0,1.251-.055a5.558,5.558,0,0,0,5.306,3.963,5.628,5.628,0,0,1-1.559-4.827c3.766-1.469,6.359-4.545,6.359-8.1,0-4.982-5.085-9.02-11.358-9.02ZM79.777,50.776C74.252,51.387,70,55.154,70,59.709c0,3.557,2.593,6.633,6.359,8.1A5.627,5.627,0,0,1,74.8,72.638a5.557,5.557,0,0,0,5.306-3.963q.616.054,1.251.055c4.333,0,8.1-1.928,10.015-4.762A13.462,13.462,0,0,1,80.95,58.794a8.986,8.986,0,0,1-1.174-8.017Z" transform="translate(-60.9 -38.53)" stroke="#fff" stroke-width="0.2" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+</svg>

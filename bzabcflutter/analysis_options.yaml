@@ -1,0 +1,23 @@
+
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    non_constant_identifier_names: false
+    constant_identifier_names: false
+    camel_case_types: false
+    camel_case_extensions: false
+    no_leading_underscores_for_local_identifiers: false
+    library_private_types_in_public_api: false
+    unnecessary_overrides: false
+    annotate_overrides: false
+    overridden_fields: false
+    library_names: false
+    prefer_interpolation_to_compose_strings: false
+    implementation_imports: false
+    library_prefixes: false
+    avoid_function_literals_in_foreach_calls: false
+    type_literal_in_constant_pattern: false
+    unrelated_type_equality_checks: false
+    depend_on_referenced_packages: false
+    

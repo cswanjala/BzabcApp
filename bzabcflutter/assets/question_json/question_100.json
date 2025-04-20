@@ -1,0 +1,76 @@
+{
+    "quiz_section_id": "467",
+    "qs_points": "5",
+    "meta_description": "This section provides a sample of QT 100",
+    "questions": [
+        {
+            "question_id": "1525",
+            "question_type_id": "100",
+            "name": "QT100",
+            "description": "This question provides a sample of QT 100",
+            "question_meta": {
+                "image": "1522168231368.jpeg",
+                "sound": "1572980223979.mp3",
+                "title": "QT100 Sample",
+                "subtitle": "Select the correct answer.  Hit enter or wait for the timer to finish.",
+                "text": "All symbols",
+                "expression": [
+                    "3",
+                    "+",
+                    "6",
+                    "-",
+                    "4",
+                    "Ã·",
+                    "2",
+                    "*",
+                    "6",
+                    "="
+                ],
+                "variations": {
+                    "0": {
+                        "range": {
+                            "low": "1",
+                            "high": "10"
+                        },
+                        "step": "1"
+                    },
+                    "2": {
+                        "range": {
+                            "low": "0",
+                            "high": "10"
+                        },
+                        "step": "1"
+                    },
+                    "4": {
+                        "range": {
+                            "low": "1",
+                            "high": "2"
+                        },
+                        "step": "1"
+                    },
+                    "6": {
+                        "range": {
+                            "low": "0",
+                            "high": "4"
+                        },
+                        "step": "0.5"
+                    },
+                    "8": {
+                        "range": {
+                            "low": "1",
+                            "high": "10"
+                        },
+                        "step": "0.25"
+                    }
+                },
+                "omitedPosition": null,
+                "useOnlyNatural": 1,
+                "typingFromRight": 0,
+                "showCarryOvers": 0
+            },
+            "iterations": "5",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

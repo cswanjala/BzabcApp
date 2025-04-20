@@ -1,0 +1,23 @@
+Launching lib\main.dart on Chrome in debug mode...
+Waiting for connection from debug service on Chrome...
+Debug service listening on ws://127.0.0.1:63212/6FdFFcw3fBg=/ws
+
+Running with unsound null safety
+For more information see https://dart.dev/null-safety/unsound-null-safety
+Debug service listening on ws://127.0.0.1:63212/6FdFFcw3fBg=/ws
+
+======== Exception caught by widgets library =======================================================
+The following TypeErrorImpl was thrown building SplashScreen(dirty):
+Expected a value of type 'Key?', but got one of type '_Type'
+
+The relevant error-causing widget was:
+  SplashScreen file:///C:/Users/vrroo/IdeaProjects/BZabcFlutter/bzabcflutter/lib/gravitybrain.dart:17:21
+When the exception was thrown, this was the stack:
+C:/b/s/w/ir/cache/builder/src/out/host_debug/dart-sdk/lib/_internal/js_dev_runtime/private/ddc_runtime/errors.dart 236:49      throw_
+C:/b/s/w/ir/cache/builder/src/out/host_debug/dart-sdk/lib/_internal/js_dev_runtime/private/ddc_runtime/errors.dart 84:3        castError
+C:/b/s/w/ir/cache/builder/src/out/host_debug/dart-sdk/lib/_internal/js_dev_runtime/private/ddc_runtime/operations.dart 442:10  cast
+C:/b/s/w/ir/cache/builder/src/out/host_debug/dart-sdk/lib/_internal/js_dev_runtime/private/ddc_runtime/types.dart 417:9        as
+packages/bzabcflutter/screen.dart 18:9                                                                                         new
+...
+====================================================================================================
+

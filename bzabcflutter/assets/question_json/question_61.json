@@ -1,0 +1,37 @@
+{
+    "quiz_section_id": "465",
+    "qs_points": "3",
+    "meta_description": "This section provides a sample of QT 61",
+    "questions": [
+        {
+            "question_id": "1522",
+            "question_type_id": "61",
+            "name": "QT61 Sample",
+            "description": "The question provides a sample of QT 61",
+            "question_meta": {
+                "questions": {
+                    "image": "1522190599653.jpeg",
+                    "label": "Spell Dog",
+                    "sound": "1481168822.mp3"
+                },
+                "answers": [
+                    {
+                        "svg": "1481113907.svg",
+                        "sound": "1481101641.mp3"
+                    },
+                    {
+                        "svg": "1481117287.svg",
+                        "sound": "1481182713.mp3"
+                    },
+                    {
+                        "svg": "1481117276.svg",
+                        "sound": "1481182608.mp3"
+                    }
+                ]
+            },
+            "iterations": "1",
+            "points_each": "3",
+            "timer": "45"
+        }
+    ]
+}

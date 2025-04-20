@@ -1,0 +1,75 @@
+{
+    "quiz_section_id": "455",
+    "qs_points": "4",
+    "meta_description": "This section provides a sample of QT20",
+    "questions": [
+        {
+            "question_id": "1495",
+            "question_type_id": "20",
+            "name": "QT20 Sample 1",
+            "description": "This question provides a sample of QT 20",
+            "question_meta": {
+                "question": {
+                    "image": "1481167098.jpeg",
+                    "label": "Reorder the word",
+                    "sound": "1481216249.mp3"
+                },
+                "text_answer": "Dog"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1496",
+            "question_type_id": "20",
+            "name": "QT20 Sample 1",
+            "description": "This question provides a sample of QT 20",
+            "question_meta": {
+                "question": {
+                    "image": "1481167084.jpeg",
+                    "label": "Reorder the word",
+                    "sound": "1481216240.mp3"
+                },
+                "text_answer": "Cat"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1497",
+            "question_type_id": "20",
+            "name": "QT20 Sample 1",
+            "description": "This question provides a sample of QT 20",
+            "question_meta": {
+                "question": {
+                    "image": "1522190613911.jpeg",
+                    "label": "Reorder the word",
+                    "sound": "1522183053946.mp3"
+                },
+                "text_answer": "Fish"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1498",
+            "question_type_id": "20",
+            "name": "QT20 Sample 1",
+            "description": "This question provides a sample of QT 20",
+            "question_meta": {
+                "question": {
+                    "image": "1522190596496.jpeg",
+                    "label": "Reorder the word",
+                    "sound": "1481216232.mp3"
+                },
+                "text_answer": "Bird"
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+name: Test, Build, Release Development Android App to Github and Google Play Store
+"on":
+  pull_request:
+    branches:
+      - prod
+
+jobs:
+  build:
+    name: Build Android App and Create release
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./bzabcflutter
+    steps:
+      - uses: actions/checkout@v3
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.ref }}
+      - uses: actions/setup-java@v3
+        with:
+          distribution: "temurin"
+          java-version: "17"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.19.4"
+      - name: Get packages
+        run: flutter pub get
+      #- run: flutter test
+      - name: Update version in YAML
+        run: |
+          dart pub global activate cider
+          flutter pub run cider bump minor --bump-build
+      - name: Commit changes
+        uses: EndBug/add-and-commit@v9
+        with:
+          author_name: GitHub Actions
+          author_email: actions@github.com
+          # Change it to your own branch
+          branch: dev-guy
+          message: "Update version on pubspec.yaml"
+          # Change it to your own branch
+          push: origin dev-guy --force
+      - name: Retrieve version
+        run: |
+          echo "VERSION_NUMBER=$(flutter pub run cider version)" >> $GITHUB_OUTPUT
+        id: version
+      - name: Decode Keystore
+        id: write_file
+        uses: timheuer/base64-to-file@v1
+        with:
+          fileName: "app_keystore.jks"
+          encodedString: ${{ secrets.KEYSTORE }}
+      - name: Build app bundle
+        run: flutter build appbundle --release -t lib/main.dart
+        env:
+          ANDROID_KEYSTORE_PATH: ${{ steps.write_file.outputs.filePath }}
+          ANDROID_KEYSTORE_ALIAS: ${{ secrets.ANDROID_KEYSTORE_ALIAS }}
+          ANDROID_KEYSTORE_PRIVATE_KEY_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PRIVATE_KEY_PASSWORD }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+      - name: Build apk
+        run: flutter build apk --release -t lib/main.dart
+        env:
+          ANDROID_KEYSTORE_PATH: ${{ steps.write_file.outputs.filePath }}
+          ANDROID_KEYSTORE_ALIAS: ${{ secrets.ANDROID_KEYSTORE_ALIAS }}
+          ANDROID_KEYSTORE_PRIVATE_KEY_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PRIVATE_KEY_PASSWORD }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+      - name: Create a Release in GitHub
+        uses: ncipollo/release-action@v1
+        with:
+          artifacts: "bzabcflutter/build/app/outputs/apk/release/*.apk,bzabcflutter/build/app/outputs/bundle/release/app-release.aab"
+          #artifacts: "bzabcflutter/build/app/outputs/flutter-apk/*.apk"
+          token: ${{ secrets.TOKEN }}
+          tag: ${{ steps.version.outputs.VERSION_NUMBER }}
+          commit: ${{ github.sha }}

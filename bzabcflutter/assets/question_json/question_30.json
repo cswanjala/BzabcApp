@@ -1,0 +1,88 @@
+{
+    "quiz_section_id": "458",
+    "qs_points": "4",
+    "meta_description": "This section provodes a sample of QT 30",
+    "questions": [
+        {
+            "question_id": "1507",
+            "question_type_id": "30",
+            "name": "QT30 Sample 1",
+            "description": "This question provides a sample of QT 30",
+            "question_meta": {
+                "question": {
+                    "image": "1522190599653.jpeg",
+                    "wordbank": "1522190599653.jpeg",
+                    "sound": "1481216249.mp3"
+                },
+                "text_answer": "I don't like dogs.",
+                "omittedWords": [
+                    "don't",
+                    "like"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1508",
+            "question_type_id": "30",
+            "name": "QT30 Sample 2",
+            "description": "This question provides a sample of QT 30",
+            "question_meta": {
+                "question": {
+                    "image": "1522190599788.jpeg",
+                    "wordbank": "1522190599788.jpeg",
+                    "sound": "1481216240.mp3"
+                },
+                "text_answer": "This is a cat.",
+                "omittedWords": [
+                    "cat"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1509",
+            "question_type_id": "30",
+            "name": "QT30 Sample 3",
+            "description": "This question provides a sample of QT 30",
+            "question_meta": {
+                "question": {
+                    "image": "1522190613911.jpeg",
+                    "wordbank": "1522190613911.jpeg",
+                    "sound": "1522183053946.mp3"
+                },
+                "text_answer": "This is a fish.",
+                "omittedWords": [
+                    "fish"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        },
+        {
+            "question_id": "1510",
+            "question_type_id": "30",
+            "name": "QT30 Sample 4",
+            "description": "This question provides a sample of QT 30",
+            "question_meta": {
+                "question": {
+                    "image": "1522190596496.jpeg",
+                    "wordbank": "1522190596496.jpeg",
+                    "sound": "1481216232.mp3"
+                },
+                "text_answer": "This is a bird.",
+                "omittedWords": [
+                    "bird"
+                ]
+            },
+            "iterations": "1",
+            "points_each": "1",
+            "timer": "45"
+        }
+    ]
+}

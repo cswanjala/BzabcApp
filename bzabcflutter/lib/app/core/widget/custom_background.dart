@@ -1,0 +1,36 @@
+import 'package:bzabcflutter/app/core/values/app_colors.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+
+class CustomBackground extends StatelessWidget {
+  const CustomBackground({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    String backgroundCustomShape =
+        '<svg viewBox="448.3 -3.9 575.7 469.9" ><path transform="translate(-478.28, 6.45)" d="M 927.7857666015625 4.804061412811279 L 927.7857666015625 4.804061412811279 L 927.7857666015625 4.804061412811279 M 927.7857666015625 4.804061412811279 C 927.7833862304688 4.777383327484131 926.5339965820312 -10.35709953308105 926.5339965820312 -10.35709953308105 C 926.5339965820312 -10.35709953308105 926.5339965820312 -10.35709953308105 926.5339965820312 -10.35709953308105 C 927.4703369140625 0.983881950378418 927.783935546875 4.784183979034424 927.7857666015625 4.804061412811279 M 926.5339965820312 -10.35709953308105 L 926.5339965820312 -10.35709953308105 L 926.5339965820312 -10.35709953308105 L 926.5339965820312 -10.35709953308105 M 1502.278198242188 459.5577697753906 L 1502.278198242188 -10.35709953308105 L 926.5339965820312 -10.35709953308105 C 926.5339965820312 -10.35709953308105 1127.117065429688 104.8100280761719 1046.276245117188 237.1891632080078 C 988.1709594726562 332.3387145996094 1067.061645507812 401.9659118652344 1253.739379882812 401.9696655273438 C 1272.221801757812 401.9700317382812 1291.745361328125 401.2880859375 1312.31298828125 399.8805541992188 C 1321.767333984375 399.2335510253906 1330.849975585938 398.9235229492188 1339.563354492188 398.9235229492188 C 1422.070434570312 398.9235229492188 1472.031005859375 426.7130737304688 1502.278198242188 459.5577697753906" fill="#3fa9f5" fill-opacity="0.5" stroke="none" stroke-width="1" stroke-opacity="0.5" stroke-miterlimit="10" stroke-linecap="butt" /></svg>';
+    return Stack(
+      children: [
+        Container(
+          color: AppColors.pageBackground,
+          child: Align(
+            alignment: Alignment.topRight,
+            child: SizedBox(
+              height: double.infinity,
+              width: MediaQuery.of(context).size.width * 0.58,
+              child: SvgPicture.string(
+                backgroundCustomShape,
+                allowDrawingOutsideViewBox: true,
+                fit: BoxFit.contain,
+                alignment: Alignment.topRight,
+              ),
+            ),
+          ),
+        ),
+        child,
+      ],
+    );
+  }
+}

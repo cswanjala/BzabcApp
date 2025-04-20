@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48.909" height="49.051" viewBox="0 0 48.909 49.051">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#d9efff"/>
+      <stop offset="1" stop-color="#5d9dd4"/>
+    </linearGradient>
+    <filter id="Path_44157" x="0" y="0" width="48.909" height="49.051" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#Path_44157)">
+    <path id="Path_44157-2" data-name="Path 44157" d="M29.638,2H5.071A3.067,3.067,0,0,0,2.015,5.071L2,32.709l6.142-6.142h21.5A3.08,3.08,0,0,0,32.709,23.5V5.071A3.08,3.08,0,0,0,29.638,2ZM12.748,15.819H9.677V12.748h3.071Zm6.142,0H15.819V12.748H18.89Zm6.142,0H21.961V12.748h3.071Z" transform="translate(7.1 4.1)" stroke="#fff" stroke-width="0.2" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

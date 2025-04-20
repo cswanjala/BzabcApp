@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="499" viewBox="0 0 1024 499">
+	<defs>
+		<radialGradient id="radial-gradient" cx="0.383" cy="0.458" fx="0.32538068294525146" fy="0.4427473843097687" r="0.98" gradientTransform="translate(0.168) scale(0.562 1)" gradientUnits="objectBoundingBox">
+			<stop offset="0" stop-color="#E1E2FA"/>
+			<stop offset="0.62" stop-color="#EBF6FF"/>
+		</radialGradient>
+	</defs>
+	<rect id="Artboard_1" data-name="Artboard 1" width="1024" height="499" fill="url(#radial-gradient)"/>
+</svg>

@@ -1,0 +1,63 @@
+{
+    "quiz_section_id": "466",
+    "qs_points": "8",
+    "meta_description": "This section provides a sample of QT 80",
+    "questions": [
+        {
+            "question_id": "1524",
+            "question_type_id": "80",
+            "name": "QT80 Sample",
+            "description": "This question provides a sample of QT 80",
+            "question_meta": {
+                "display": "Coloring the teddy bear.",
+                "svg": "1525748977236.svg",
+                "sound": "1481288998.mp3",
+                "answers": [
+                    {
+                        "layer": "Fur",
+                        "color": "Grey",
+                        "sound": "1481288979.mp3"
+                    },
+                    {
+                        "layer": "Ears",
+                        "color": "Brown",
+                        "sound": "1481288955.mp3"
+                    },
+                    {
+                        "layer": "Eyes",
+                        "color": "Blue",
+                        "sound": "1481288967.mp3"
+                    },
+                    {
+                        "layer": "Nose",
+                        "color": "Black",
+                        "sound": "1481289584.mp3"
+                    },
+                    {
+                        "layer": "Tummy",
+                        "color": "White",
+                        "sound": "1525384362142.mp3"
+                    },
+                    {
+                        "layer": "Mouth",
+                        "color": "White",
+                        "sound": "1525384358222.mp3"
+                    },
+                    {
+                        "layer": "tieButton",
+                        "color": "Green",
+                        "sound": "1525384361819.mp3"
+                    },
+                    {
+                        "layer": "Tie",
+                        "color": "Yellow",
+                        "sound": "1525384354472.mp3"
+                    }
+                ]
+            },
+            "iterations": "1",
+            "points_each": "8",
+            "timer": "200"
+        }
+    ]
+}
